@@ -59,7 +59,7 @@ SyncService.cs # Orchestrates the integration flow
 ---
 
 ## How to Run
-bash
+'''bash
 dotnet restore
 dotnet run
 
