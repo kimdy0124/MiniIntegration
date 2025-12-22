@@ -59,7 +59,7 @@ SyncService.cs # Orchestrates the integration flow
 ---
 
 ## How to Run
-```bash
+bash
 dotnet restore
 dotnet run
 
@@ -73,7 +73,7 @@ Sent enrollment data to Brightspace
 Synchronization completed successfully
 
 ---
-Notes
+## Notes
 
 -PowerSchool and Brightspace are simulated using mock data
 -The architecture mirrors real-world enterprise integration patterns
